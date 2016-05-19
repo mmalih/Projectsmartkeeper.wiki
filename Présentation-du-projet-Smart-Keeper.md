@@ -1,0 +1,3 @@
+Smart Keeper: "Smart Keeper, Scan better, Save stronger" 
+
+Notre application « Smartkeeper » a pour but de scanner tous types de documents avec l’appareil photo, de les archiver en pdf puis de les trier. Ces documents sont stockés sur la mémoire du téléphone et on envisage dans une version future de les stocker sur un serveur Cloud. Il s’agit d’une application mobile sous Android et iOS. L’application sera gratuite, mais certaines fonctionnalités pourront être payantes. Il existe beaucoup d’applications similaires sur le marché mais ces dernières ne proposent pas de fonctionnalité de tri contrairement à la nôtre. Elle est destinée à tout individu souhaitant sauvegarder ses documents de manière intelligente afin d’éviter leur perte ou leur dégradation.
